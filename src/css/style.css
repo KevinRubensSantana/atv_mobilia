@@ -1,0 +1,104 @@
+:root {
+  --main-bg-color: brown;
+  font-size: clamp(0.9375rem, 0.9119rem + 0.1136vw, 1rem);
+  font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+}
+a{
+    text-decoration: none; /* remove o sublinhado dos links */
+    color: black; /* altera a cor de todos os links das páginas */
+}
+
+
+/* HEADER */
+
+header {
+  padding: 3vw 10vw 3vw 10vw;
+}
+
+header nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+header nav h1 {
+  font-size: 1.5rem;
+  font-weight: bold;
+}
+
+header nav ul {
+  display: flex;
+}
+
+header nav ul li {
+  margin: 0 13px 0 13px;
+}
+
+/*banner*/
+
+main section.banner {
+  display: flex;
+  background-color: #F2F0FF;
+  padding: 3vw 10vw 3vw 10vw
+}
+
+section.banner div.primeiro p.destaque {
+  color: #FB2E86;
+  font-weight: bold;
+  font-size: 0.9rem;
+}
+
+section.banner div.primeiro h2 {
+  font-size: 1.7rem;
+  font-weight: bold;
+}
+
+section.banner div.primeiro button {
+  background-color: #FB2E86;
+  padding:  10px 25px;
+  font-size: 0.8rem;
+  color: #F2F0FF;
+  
+}
+
+section.banner div.imagem {
+  width: 30% ;
+  margin: 0 0 0 10%;
+}
+
+section.banner div.primeiro p.botao {
+  margin: 70px 30px 20px 30px
+}
+
+/* meio */
+
+section.meio {
+  padding: 2vw 10vw 3vw 10vw;
+}
+
+section.meio h2 {
+  text-align: center;
+  font-weight: bold;
+  font-size: 20px;
+  color: #1A0B5B;
+  margin: 5px 0 5px 0;
+}
+section.meio ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+}
+
+section.meio ul li {
+  width: 30%;
+}
+
+section.meio ul li p {
+  background-color: #EEEFFB;
+  text-align: center;
+}
+
+section.meio ul li h3 {
+  color: #151875;
+  margin: 10px;
+}
