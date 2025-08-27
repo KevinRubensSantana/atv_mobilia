@@ -62,8 +62,8 @@ section.banner div.primeiro button {
 }
 
 section.banner div.imagem {
-  width: 30% ;
-  margin: 0 0 0 10%;
+  width: 30%;
+  margin: 0 0 0 40%;
 }
 
 section.banner div.primeiro p.botao {
@@ -102,3 +102,64 @@ section.meio ul li h3 {
   color: #151875;
   margin: 10px;
 }
+
+section.convite {
+  padding: 3vw 10vw 3vw 10vw;
+  background: url(../src/img/Neco-Arc-PNG-File.png) no-repeat;
+  background-position: right 2px top 0px;
+} 
+
+section.convite h2 {
+  text-align: center;
+  font-weight: bolder;
+  font-size: 30px;
+  color: #151875;
+  margin: 5px 0 5px 0;
+}
+
+section.convite p button{
+  background-color: #FB2E86;
+  padding:  10px 25px;
+  font-size: 0.8rem;
+  color: #F2F0FF;
+  display: block;
+  margin: 20px auto 0 auto;
+}
+
+/* footer */
+
+footer {
+  display: flex;
+  justify-content: space-between;
+  padding: 3vw 10vw;
+  background-color: #EEEFFB;
+}
+
+footer div.contato h2 {
+  font-size: 2rem;
+  font-weight: bold;
+  margin-bottom: 15px;
+}
+
+footer div.Pages h3 {
+  font-size: 1.1rem;
+  font-weight: bold;
+  margin-bottom: 10px;
+  margin-top: 12px;
+}
+
+footer div.contato ul li a{
+  font-size: 1rem;
+  margin-bottom: 13px;
+  display: block;
+  color: #8A8FB9;
+}
+
+footer div.Pages ul li a{
+  font-size: 1rem;
+  margin-bottom: 10px;
+  margin-top: 25px;
+  display: block;
+  color: #8A8FB9;
+}
+
